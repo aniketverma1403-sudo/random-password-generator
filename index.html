@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  
+  <!-- Google Fonts Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Password Generator</h2>
+
+    <!-- Display area -->
+    <div class="result-container">
+      <input type="text" id="password" readonly placeholder="Your password will appear here" >
+      <button id="copy-btn"><img src="./images/copy.png" alt="copy"></button>
+    </div>
+
+    <!-- Controls -->
+    <div class="settings">
+      <div class="setting">
+        <label for="length">Password Length: <span id="length-val">12</span></label>
+        <input type="range" id="length" min="6" max="32" value="12">
+      </div>
+
+      <div class="setting">
+        <label><input type="checkbox" id="uppercase" checked> Include Uppercase</label>
+      </div>
+      <div class="setting">
+        <label><input type="checkbox" id="lowercase" checked> Include Lowercase</label>
+      </div>
+      <div class="setting">
+        <label><input type="checkbox" id="numbers" checked> Include Numbers</label>
+      </div>
+      <div class="setting">
+        <label><input type="checkbox" id="symbols" checked> Include Symbols</label>
+      </div>
+    </div>
+
+    <button id="generate-btn">Generate Password</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
